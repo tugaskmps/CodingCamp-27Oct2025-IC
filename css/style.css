@@ -1,0 +1,151 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 600px;
+}
+
+.todo-box {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.todo-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2d3436;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-group input, 
+.form-group button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+#taskInput {
+  flex: 1;
+}
+
+#dateInput {
+  width: 160px;
+}
+
+#addBtn {
+  background-color: #4c6ef5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addBtn:hover {
+  background-color: #3b5bdb;
+}
+
+/* Filter section */
+.filter-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter-group input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.filter-group button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#filterBtn {
+  background-color: #74c0fc;
+  color: #fff;
+}
+
+#filterBtn:hover {
+  background-color: #4dabf7;
+}
+
+#resetBtn {
+  background-color: #adb5bd;
+  color: #fff;
+}
+
+#resetBtn:hover {
+  background-color: #868e96;
+}
+
+.delete-all {
+  background-color: #fa5252;
+  color: #fff;
+}
+
+.delete-all:hover {
+  background-color: #e03131;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fdfdfd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #dee2e6;
+  text-align: center;
+}
+
+th {
+  background-color: #e9ecef;
+  color: #343a40;
+}
+
+.empty {
+  color: #868e96;
+  text-align: center;
+}
+
+/* Status */
+.done {
+  color: #2b8a3e;
+  font-weight: 600;
+}
+
+.pending {
+  color: #f59f00;
+  font-weight: 600;
+}
+
+/* Validation effect */
+input:invalid {
+  border-color: #fa5252;
+  background-color: #fff5f5;
+}
